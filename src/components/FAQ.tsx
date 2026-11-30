@@ -5,11 +5,11 @@ import { Plus } from "lucide-react";
 const faqs = [
   {
     q: "What is COREUSD (crUSD)?",
-    a: "COREUSD is a TRC-20 stablecoin pegged 1:1 to the US Dollar, issued natively on the Tron network. Every crUSD is backed by at least $1.18 of diversified collateral held in transparent, on-chain reserve contracts, making it over-collateralized by design.",
+    a: "COREUSD is a TRC-20 stablecoin pegged 1:1 to the US Dollar, issued natively on the Tron network. Every crUSD is backed by at least $1 of diversified collateral held in transparent, on-chain reserve contracts, making it over-collateralized by design.",
   },
   {
     q: "How does crUSD maintain its $1.00 peg?",
-    a: "Three reinforcing mechanisms: (1) deterministic 1:1 mint and redemption against collateral, (2) a 118%+ collateralized reserve buffer that absorbs shocks, and (3) open arbitrage — any deviation from peg creates an immediate profit opportunity that traders close within a single 3-second block window.",
+    a: "Three reinforcing mechanisms: (1) deterministic 1:1 mint and redemption against collateral, (2) a 100%+ collateralized reserve buffer that absorbs shocks, and (3) open arbitrage — any deviation from peg creates an immediate profit opportunity that traders close within a single 3-second block window.",
   },
   {
     q: "What collateral backs crUSD?",
