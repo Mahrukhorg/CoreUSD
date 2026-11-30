@@ -75,12 +75,12 @@ export default function Footer() {
       {/* contract bar */}
       <div className="relative border-y border-white/6 bg-void/70">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div className="font-mono text-[10px] tracking-[0.22em] text-dim">GATE CONTRACT (TRC-20)</div>
+          <div className="font-mono text-[10px] tracking-[0.22em] text-dim">CoreUSD (TRC-20)</div>
           <button onClick={copy} className="group flex items-center gap-3 font-mono text-[11px] text-mute hover:text-ice transition-colors">
             <span className="truncate max-w-[280px] sm:max-w-none">{CONTRACT}</span>
             {copied ? <Check className="w-3.5 h-3.5 text-emerald-400" /> : <Copy className="w-3.5 h-3.5 text-crimson" />}
           </button>
-          <div className="font-mono text-[10px] tracking-[0.22em] text-dim">AUDITED · 2024</div>
+          <div className="font-mono text-[10px] tracking-[0.22em] text-dim">Tronlink · 2026</div>
         </div>
       </div>
 
