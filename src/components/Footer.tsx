@@ -14,12 +14,12 @@ const GithubIcon = () => (
   </svg>
 );
 
-const CONTRACT = "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t";
+const CONTRACT = "TLpUWaWRBXAxMQDZVpgKH3dBzDXKLUUCtX";
 
 const cols = [
-  { title: "PROTOCOL", links: ["Whitepaper", "Audit Reports", "Reserve Dashboard", "Governance", "Brand Kit"] },
-  { title: "DEVELOPERS", links: ["Documentation", "GitHub", "Bug Bounty", "TRC-20 Spec", "Status Page"] },
-  { title: "ECOSYSTEM", links: ["SunSwap Pool", "JustLend Vault", "Merchant SDK", "Exchange Listings"] },
+  { title: "PROTOCOL", links: ["Whitepaper", "Audit Reports", "Reserve Dashboard"] },
+  { title: "DEVELOPERS", links: ["Documentation", "GitHub", "TRC-20 Spec", "Status Page"] },
+  { title: "ECOSYSTEM", links: ["SunSwap Pool", "JustLend Vault", "Exchange Listings"] },
 ];
 
 export default function Footer() {
