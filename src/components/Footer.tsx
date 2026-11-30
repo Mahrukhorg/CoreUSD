@@ -116,7 +116,7 @@ export default function Footer() {
             <ul className="space-y-3">
               {c.links.map((l) => (
                 <li key={l}>
-                  <a href="#" className="text-[13px] text-mute hover:text-crimson-soft transition-colors">
+                  <a href="https://www.dextools.io/app/tron/pair-explorer/0xb8565e09f7b4cf23586df6a83369b1505c7791969f18a57b234cdcc05d0e529a" className="text-[13px] text-mute hover:text-crimson-soft transition-colors">
                     {l}
                   </a>
                 </li>
@@ -129,15 +129,14 @@ export default function Footer() {
       {/* bottom bar */}
       <div className="relative border-t border-white/6">
         <div className="max-w-7xl mx-auto px-5 sm:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 font-mono text-[10px] tracking-[0.18em] text-dim">
-          <div>© 2025 COREUSD · ALL RIGHTS RESERVED</div>
+          <div>© 2026 COREUSD · ALL RIGHTS RESERVED</div>
           <div className="flex items-center gap-2">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse-dot" />
-            ALL SYSTEMS OPERATIONAL
+            
           </div>
           <div className="flex gap-6">
             <a href="#" className="hover:text-mute transition-colors">PRIVACY</a>
-            <a href="#" className="hover:text-mute transition-colors">TERMS</a>
-            <a href="#" className="hover:text-mute transition-colors">RISK DISCLOSURE</a>
+            <a href="#" className="hover:text-mute transition-colors">TERMS</a> 
           </div>
         </div>
       </div>
