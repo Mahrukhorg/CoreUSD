@@ -3,12 +3,12 @@ import { TrendingUp, TrendingDown, Minus } from "lucide-react";
 const items = [
   { pair: "crUSD / USDT", value: "1.0002", change: "+0.02%", up: true },
   { pair: "crUSD / USD", value: "1.0001", change: "+0.01%", up: true },
-  { pair: "crUSD / TRX", value: "0.00251", change: "0.00%", flat: true },
-  { pair: "SUPPLY", value: "712,406,233 crUSD", change: "+1.2M / 24H", up: true },
+  { pair: "crUSD / TRX", value: "0.29251", change: "0.00%", flat: true },
+  { pair: "SUPPLY", value: "1000,000,000 crUSD", change: "+1.2M / 24H", up: true },
   { pair: "TVL RESERVE", value: "$842.4M", change: "+4.1%", up: true },
-  { pair: "HOLDERS", value: "128,547", change: "+892", up: true },
-  { pair: "MINTED TODAY", value: "6,204,100", change: "", up: true },
-  { pair: "BURNED TODAY", value: "2,847,600", change: "", down: true },
+  { pair: "HOLDERS", value: "13", change: "+2", up: true },
+  { pair: "MINTED TODAY", value: "6", change: "", up: true },
+  { pair: "BURNED TODAY", value: "2", change: "", down: true },
   { pair: "PEG HEALTH", value: "STRONG", change: "", up: true },
   { pair: "BLOCK HEIGHT", value: "58,204,119", change: "3s blocks", flat: true },
 ];
