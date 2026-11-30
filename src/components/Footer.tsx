@@ -17,8 +17,8 @@ const GithubIcon = () => (
 const CONTRACT = "TLpUWaWRBXAxMQDZVpgKH3dBzDXKLUUCtX";
 
 const cols = [
-  { title: "PROTOCOL", links: ["Whitepaper", "Audit Reports", "Reserve Dashboard"] },
-  { title: "DEVELOPERS", links: ["Documentation", "GitHub", "TRC-20 Spec", "Status Page"] },
+  { title: "PROTOCOL", links: ["Whitepaper", "Reserve Dashboard"] },
+  { title: "DEVELOPERS", links: [ "GitHub", "TRC-20 Spec", "Status Page"] },
   { title: "ECOSYSTEM", links: ["SunSwap Pool", "JustLend Vault", "Exchange Listings"] },
 ];
 
@@ -102,7 +102,7 @@ export default function Footer() {
             for the Tron network. Not a promise — a protocol.
           </p>
           <div className="flex gap-3 mt-6">
-            {[XIcon, Send, MessageCircle, GithubIcon].map((Icon, i) => (
+            {[XIcon, GithubIcon].map((Icon, i) => (
               <a key={i} href="#" className="w-10 h-10 rounded-xl border border-white/10 flex items-center justify-center text-mute hover:text-crimson hover:border-crimson/40 hover:shadow-[0_0_18px_rgba(255,32,50,0.25)] transition-all duration-300">
                 <Icon className="w-4.5 h-4.5" strokeWidth={1.6} />
               </a>
