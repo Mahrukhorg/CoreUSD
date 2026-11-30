@@ -64,7 +64,7 @@ export default function Footer() {
               <span className="relative z-10">MINT crUSD NOW</span>
               <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/25 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-700" />
             </a>
-            <a href="#peg" className="flex items-center gap-2 border border-white/12 hover:border-crimson/50 font-display font-semibold text-sm tracking-wide px-8 py-4 rounded-full transition-colors duration-300">
+            <a href="https://www.dextools.io/app/tron/pair-explorer/0xb8565e09f7b4cf23586df6a83369b1505c7791969f18a57b234cdcc05d0e529a" className="flex items-center gap-2 border border-white/12 hover:border-crimson/50 font-display font-semibold text-sm tracking-wide px-8 py-4 rounded-full transition-colors duration-300">
               VIEW LIVE PEG
               <ArrowUpRight className="w-4 h-4 text-crimson" />
             </a>
