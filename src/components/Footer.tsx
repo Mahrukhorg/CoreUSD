@@ -56,7 +56,7 @@ export default function Footer() {
             </span>
           </h2>
           <p className="mt-8 text-mute max-w-xl mx-auto leading-relaxed">
-            Join 128,000+ holders who trust the hardest peg on the fastest network.
+            Join crUSD holders who trust the hardest peg on the fastest network.
             The gate is open — mint your first crUSD in under a minute.
           </p>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
